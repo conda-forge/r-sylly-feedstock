@@ -3,7 +3,7 @@
 
 package:
   name: r-sylly
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f63284337e779cf71a9dade4f450b1b580e35db120908dbf9551cc9ed26e6e42
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
